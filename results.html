@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regime Volatility Labs — Results</title>
+<meta name="description" content="Regime Volatility Labs — systematic research, mathematical approach.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#111111;text-decoration:none}a:hover{color:#000000;text-decoration:underline}
+th,td{text-align:right;padding:10px 16px;border-bottom:1px solid #e5e5e5;white-space:nowrap;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:500;color:#555555;font-size:12px;letter-spacing:0.08em;text-transform:uppercase}
+.oos td{font-weight:500;color:#000000}
+.rv-draw{stroke-dasharray:4000;stroke-dashoffset:0;animation:rvdraw 2.2s ease-out}
+@keyframes rvdraw{from{stroke-dashoffset:4000}}
+@media (prefers-reduced-motion: reduce){.rv-draw{animation:none}}
+</style>
+
+</head>
+<body>
+
+<div style="box-sizing: border-box; background: #ffffff; color: #111111; font-family: Inter, system-ui, sans-serif">
+  <header style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding: 28px 6vw; border-bottom: 1px solid #e5e5e5">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; color: #111111">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" fill="none" stroke="#111111" stroke-width="1.5"></rect><path d="M5 19 L10 12 L14 16 L19 8 L23 13" fill="none" stroke="#111111" stroke-width="1.5"></path></svg>
+      <span style="font-family: 'EB Garamond', Georgia, serif; font-size: 20px; letter-spacing: 0.04em">Regime Volatility Labs</span>
+    </a>
+    <nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 14px">
+      <a href="results.html" aria-current="page" style="color: #111111; border-bottom: 1px solid #111111">Results</a>
+      <a href="notes.html">Notes</a>
+      <a href="index.html">About</a>
+      <a href="index.html">Disclosures</a>
+    </nav>
+  </header>
+
+  <main style="padding: 56px 6vw 64px; max-width: 1240px; display: flex; flex-direction: column; gap: 56px">
+    <div>
+      <h1 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 48px; color: #000000">Results</h1>
+      <p style="margin: 12px 0 0; max-width: 760px; font-size: 16px; line-height: 1.65; color: #444444">Each strategy's history is split in two. <b style="color: #111111">Backtest</b>: the years the rules were built on. <b style="color: #111111">Out-of-sample</b>: later years the rules had never seen, run with the rules frozen and nothing changed. A strategy that keeps working out-of-sample is more likely to be real than lucky. All figures are simulations.</p>
+    </div>
+
+
+    <section id="engines" aria-label="Engines" style="display: flex; flex-direction: column; gap: 20px">
+      <div>
+        <h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 30px; color: #000000">Engines</h2>
+        <p style="margin: 6px 0 0; max-width: 760px; font-size: 15px; line-height: 1.6; color: #555555">Each engine is an independent rule set. Open one to see its full record. Equity figures are compounded; crypto figures are simple yearly returns at 0.5% risk per trade. Walk-forward means settings were re-chosen each year from earlier years only; Backtest means fixed settings on history. All are simulations.</p>
+      </div>
+      <div id="rv-cards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px"></div>
+      </section>
+<div id="rv-modal"></div>
+    <section id="graveyard" aria-label="Rejected research" style="border-top: 1px solid #e5e5e5; border-bottom: 1px solid #e5e5e5; padding: 48px 0; display: flex; flex-direction: column; gap: 16px">
+      <h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 30px; color: #000000">Rejected research</h2>
+      <p style="margin: 0; max-width: 820px; font-family: 'EB Garamond', Georgia, serif; font-size: 26px; line-height: 1.45; color: #111111">More than 150 ideas, thousands of rule variations, models and market classifications — tested on survivor-free data, after costs, and on years they had never seen.</p>
+      <p style="margin: 0; max-width: 760px; font-size: 16px; line-height: 1.65; color: #444444">Almost all of them failed. Some had no edge at all; some had an edge that trading costs erased; some worked for a while and faded on new data. Only the engines above survived every test.</p>
+    </section>
+
+    <section aria-label="Indian equities" style="display: flex; flex-direction: column; gap: 20px">
+      <div>
+        <h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 30px; color: #000000">Indian equities — systematic</h2>
+        <p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6; color: #555555">A concentrated portfolio of NSE stocks, managed by fixed rules. Survivor-free data, delisted companies included. Compounded yearly return.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: #e5e5e5; border: 1px solid #e5e5e5">
+        <div style="background: #ffffff; padding: 24px; min-width: 0"><p style="margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Backtest 2008–2016</p><p style="margin: 10px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 36px; color: #000000">53.8% a year</p><p style="margin: 4px 0 0; font-size: 13px; color: #555555">Nifty 50: 3.2% a year</p></div>
+        <div style="background: #ffffff; padding: 24px; min-width: 0"><p style="margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Out-of-sample 2017–2026</p><p style="margin: 10px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 36px; color: #000000">55.9% a year</p><p style="margin: 4px 0 0; font-size: 13px; color: #555555">Nifty 50: 12.1% a year</p></div>
+        <div style="background: #ffffff; padding: 24px; min-width: 0"><p style="margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Largest fall</p><p style="margin: 10px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 36px; color: #000000">37.2% / 35.6%</p><p style="margin: 4px 0 0; font-size: 13px; color: #555555">Backtest / out-of-sample</p></div>
+      </div>
+      <div style="overflow-x: auto; border: 1px solid #e5e5e5">
+        <table style="width: 100%; border-collapse: collapse; font-size: 14px">
+          <thead><tr><th scope="col">Year</th><th scope="col">Strategy</th><th scope="col">Nifty 50</th><th scope="col">Period</th></tr></thead>
+          <tbody>
+            <tr><td>2008</td><td>+12.1%</td><td>−51.8%</td><td>Backtest</td></tr>
+            <tr><td>2009</td><td>+59.0%</td><td>+75.8%</td><td>Backtest</td></tr>
+            <tr><td>2010</td><td>+11.6%</td><td>+17.9%</td><td>Backtest</td></tr>
+            <tr><td>2011</td><td>+5.9%</td><td>−24.6%</td><td>Backtest</td></tr>
+            <tr><td>2012</td><td>+121.2%</td><td>+27.7%</td><td>Backtest</td></tr>
+            <tr><td>2013</td><td>+58.8%</td><td>+6.8%</td><td>Backtest</td></tr>
+            <tr><td>2014</td><td>+125.4%</td><td>+31.4%</td><td>Backtest</td></tr>
+            <tr><td>2015</td><td>+147.1%</td><td>−4.1%</td><td>Backtest</td></tr>
+            <tr><td>2016</td><td>+12.9%</td><td>+3.0%</td><td>Backtest</td></tr>
+            <tr class="oos"><td>2017</td><td>+85.4%</td><td>+28.6%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2018</td><td>+20.3%</td><td>+3.2%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2019</td><td>−11.7%</td><td>+12.0%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2020</td><td>+209.9%</td><td>+14.9%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2021</td><td>+160.6%</td><td>+24.1%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2022</td><td>+28.7%</td><td>+4.3%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2023</td><td>+63.6%</td><td>+20.0%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2024</td><td>+60.7%</td><td>+8.8%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2025</td><td>+23.4%</td><td>+10.5%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2026</td><td>+27.5%</td><td>−1.5%</td><td>Out-of-sample</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin: 0; font-size: 13px; line-height: 1.6; color: #555555">Execution delays lowered the long-run figure by about 12 points a year in testing. Holdings are shown by name and price only.</p>
+    </section>
+
+    <section aria-label="Crypto systems" style="display: flex; flex-direction: column; gap: 20px">
+      <div>
+        <h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 30px; color: #000000">Crypto systems</h2>
+        <p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6; color: #555555">Crypto futures, several rule-based systems run together. Yearly return at 0.5% risk per trade, simple (not compounded). Data begins 2018.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: #e5e5e5; border: 1px solid #e5e5e5">
+        <div style="background: #ffffff; padding: 24px; min-width: 0"><p style="margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Backtest 2018–2022</p><p style="margin: 10px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 36px; color: #000000">155% a year</p><p style="margin: 4px 0 0; font-size: 13px; color: #555555">Average, simple</p></div>
+        <div style="background: #ffffff; padding: 24px; min-width: 0"><p style="margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Out-of-sample 2023–2026</p><p style="margin: 10px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 36px; color: #000000">184% a year</p><p style="margin: 4px 0 0; font-size: 13px; color: #555555">Average, simple; 2026 to 26 Nov</p></div>
+        <div style="background: #ffffff; padding: 24px; min-width: 0"><p style="margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Largest fall</p><p style="margin: 10px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 36px; color: #000000">29.2 pts</p><p style="margin: 4px 0 0; font-size: 13px; color: #555555">Backtest 2018–2022</p></div>
+      </div>
+      <div style="overflow-x: auto; border: 1px solid #e5e5e5">
+        <table style="width: 100%; border-collapse: collapse; font-size: 14px">
+          <thead><tr><th scope="col">Year</th><th scope="col">Return</th><th scope="col">Period</th></tr></thead>
+          <tbody>
+            <tr><td>2018</td><td>+62.6%</td><td>Backtest</td></tr>
+            <tr><td>2019</td><td>+131.1%</td><td>Backtest</td></tr>
+            <tr><td>2020</td><td>+268.5%</td><td>Backtest</td></tr>
+            <tr><td>2021</td><td>+148.8%</td><td>Backtest</td></tr>
+            <tr><td>2022</td><td>+22.1%</td><td>Backtest</td></tr>
+            <tr class="oos"><td>2023</td><td>+335.4%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2024</td><td>+163.7%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2025</td><td>+156.0%</td><td>Out-of-sample</td></tr>
+            <tr class="oos"><td>2026 (to 26 Nov)</td><td>+79.8%</td><td>Out-of-sample</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin: 0; font-size: 13px; line-height: 1.6; color: #555555">Out-of-sample years are walk-forward: before each year, the system settings were chosen using only the years before it, then left unchanged for that year. Simulated before taxes; real trading is usually lower because of slippage and funding costs.</p>
+    </section>
+
+    <section aria-label="Indian equities long-term" style="border: 1px solid #e5e5e5; padding: 24px">
+      <h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 26px; color: #000000">Indian equities — long-term</h2>
+      <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.6; color: #555555">Small, profitable, growing companies at reasonable prices, held for years. Results will be added here when the test on official NSE filings is complete.</p>
+    </section>
+  </main>
+
+  <footer style="padding: 28px 6vw 36px; border-top: 1px solid #e5e5e5; font-size: 12px; line-height: 1.7; color: #555555">
+    <p style="margin: 0; max-width: 900px">Personal research log, not investment advice. All results on this page are simulations, not real trading. Not registered with SEBI as an investment adviser or research analyst; no money is managed for others.</p>
+  </footer>
+</div>
+
+<script>
+
+class Component {
+
+  renderVals() {
+    const DATA = [{"name": "ORCA", "market": "Indian equities", "method": "Cross-sectional persistence factor on a survivor-free emerging-cap universe; inverse-volatility risk parity with convex winner retention and asymmetric drawdown truncation.", "full": "Optimised Rank-Concentrated Allocation", "split": 2017, "l1": "Backtest 2008–16", "v1": "53.8% a year", "l2": "Out-of-sample 2017–26", "v2": "55.9% a year", "kind": "equity", "wf": false, "years": [[2008, 12.1], [2009, 59.0], [2010, 11.6], [2011, 5.9], [2012, 121.2], [2013, 58.8], [2014, 125.4], [2015, 147.1], [2016, 12.9], [2017, 85.4], [2018, 20.3], [2019, -11.7], [2020, 209.9], [2021, 160.6], [2022, 28.7], [2023, 63.6], [2024, 60.7], [2025, 23.4], [2026, 27.5]], "curve": [104.0, 86.6, 98.1, 95.9, 129.2, 132.5, 119.4, 110.5, 108.6, 110.7, 112.1, 109.5, 104.4, 100.7, 104.3, 158.5, 155.0, 163.4, 177.5, 187.4, 173.3, 178.1, 178.3, 177.7, 182.1, 204.2, 214.6, 196.4, 202.2, 205.5, 211.2, 224.4, 231.6, 217.8, 199.0, 192.0, 180.4, 229.0, 240.8, 252.6, 257.4, 307.9, 277.1, 279.2, 272.7, 228.3, 210.7, 239.6, 264.8, 283.1, 313.4, 317.7, 346.7, 333.3, 335.2, 380.0, 421.7, 439.5, 466.2, 443.8, 429.4, 415.3, 483.0, 525.6, 503.7, 538.2, 544.6, 618.5, 653.4, 662.8, 740.4, 747.0, 751.5, 820.2, 1051.1, 1106.5, 1104.8, 1211.5, 1240.1, 1304.2, 1296.5, 1650.6, 1668.5, 2075.2, 2184.1, 1990.8, 2060.9, 2342.4, 2587.3, 2878.9, 2637.4, 2737.6, 3535.7, 4145.8, 4123.5, 4061.7, 3534.1, 5344.2, 5286.7, 5808.5, 7129.8, 7412.9, 5918.4, 5333.5, 5565.8, 4673.4, 4656.3, 4824.8, 4939.5, 5108.5, 5193.6, 5269.4, 5715.6, 6412.0, 5994.2, 5924.7, 7856.1, 8271.6, 8630.5, 8646.9, 8041.7, 7340.8, 9411.4, 10334.8, 9070.6, 8995.7, 11573.0, 10578.2, 10065.2, 10323.2, 10379.4, 10544.4, 9581.8, 9425.7, 9041.6, 8936.5, 8729.0, 8319.3, 7713.3, 8340.4, 8747.6, 9325.2, 9168.1, 9607.8, 8512.9, 7457.3, 9446.6, 9655.9, 11173.0, 12062.4, 19064.9, 19582.0, 20039.3, 29135.9, 28408.6, 28092.6, 42741.7, 38381.4, 38624.8, 43211.8, 44238.4, 53434.4, 47661.5, 54954.8, 57410.3, 68974.2, 74029.0, 69667.8, 64382.7, 85710.6, 84246.4, 73989.3, 65430.4, 70507.8, 76128.0, 74972.8, 83397.7, 83969.2, 95282.3, 121737.4, 108983.5, 114261.3, 135640.6, 123978.7, 142499.9, 150205.7, 129872.5, 137812.0, 134125.3, 155522.2, 155916.5, 198297.8, 240772.8, 215303.7, 265502.8, 246708.9, 240599.5, 252808.2, 255726.1, 264390.9, 238713.4, 249306.8, 250553.5, 254772.4, 262008.5, 276071.1, 276208.0, 275228.1, 292826.0, 295849.7, 307097.0, 277855.8, 265084.4, 288878.2, 309112.2, 269598.6, 249816.3, 229047.6, 231826.0, 289623.4, 336128.9, 345792.8, 385223.4, 449035.8, 393241.2, 397877.9, 394064.7], "start": "2008-02", "stats": {"avg": 54.9, "dd": -37.2, "sharpe": 1.22, "posm": 64, "best": 209.9, "worst": -11.7}}, {"name": "QUEST", "market": "Indian equities", "method": "Point-in-time fundamental composite (capital efficiency, growth durability, valuation discipline) over an emerging-cap universe; multi-year holding horizon.", "full": "Quality, Undervaluation & Earnings-Scaled Thesis", "split": null, "l1": "Status", "v1": "In testing", "l2": "Results", "v2": "To follow"}, {"name": "MARS-α", "market": "Crypto futures", "method": "Discretised state-transition estimator over a short horizon; positions taken when posterior drift clears a volatility-scaled hurdle.", "full": "Multi-state Adaptive Regime System · fast", "split": null, "l1": "Backtest 2018–22", "v1": "13.7% a year", "l2": "Backtest 2023–26", "v2": "17.6% a year", "kind": "crypto", "wf": false, "years": [[2018, 11.2], [2019, 21.3], [2020, 32.9], [2021, -4.3], [2022, 7.5], [2023, 37.8], [2024, 14.3], [2025, 11.9], [2026, 6.6]], "curve": [5.1, 6.4, 8.1, 6.2, 5.3, 12.6, 13.9, 14.3, 18.1, 15.5, 13.1, 11.2, 11.6, 14.5, 14.1, 13.4, 15.7, 25.5, 24.3, 24.1, 30.5, 30.2, 31.1, 32.5, 32.2, 32.3, 36.4, 46.1, 52.4, 49.2, 60.7, 62.0, 64.3, 64.9, 66.9, 65.4, 65.6, 63.3, 62.8, 61.6, 61.5, 61.3, 54.4, 55.5, 64.8, 65.5, 63.2, 61.0, 63.6, 62.6, 62.8, 65.6, 67.2, 69.2, 67.4, 66.2, 66.3, 65.1, 67.7, 68.5, 68.5, 68.5, 74.5, 82.8, 81.3, 89.1, 88.0, 87.9, 87.3, 101.5, 100.4, 106.4, 106.5, 112.5, 111.8, 110.7, 111.7, 111.8, 116.2, 115.1, 119.4, 118.4, 120.4, 120.6, 120.9, 125.6, 125.2, 124.2, 122.3, 124.2, 126.6, 129.9, 127.9, 127.5, 133.7, 132.5, 130.3, 131.7, 131.6, 130.7, 129.5, 131.3, 132.1, 136.5, 136.3, 135.1, 139.1], "start": "2018-01", "stats": {"avg": 16.6, "dd": -12.5, "sharpe": 1.35, "posm": 55, "best": 37.8, "worst": -4.3}}, {"name": "MARS-β", "market": "Crypto futures", "method": "The same state-transition framework on an intermediate horizon, with stricter evidence thresholds and agreement-weighted sizing.", "full": "Multi-state Adaptive Regime System · medium", "split": null, "l1": "Backtest 2018–22", "v1": "8.5% a year", "l2": "Backtest 2023–26", "v2": "11.2% a year", "kind": "crypto", "wf": false, "years": [[2018, 9.1], [2019, 8.6], [2020, 17.5], [2021, 3.4], [2022, 4.1], [2023, 27.1], [2024, 3.6], [2025, 9.3], [2026, 4.9]], "curve": [2.5, -2.4, -5.0, -6.6, -9.7, -4.5, -1.9, 4.0, 5.4, 4.2, 10.6, 9.1, 7.4, 6.8, 6.3, 6.1, 6.7, 13.5, 12.3, 9.5, 9.6, 10.2, 12.9, 17.7, 17.2, 16.0, 24.9, 24.1, 29.8, 28.1, 27.7, 29.1, 29.5, 34.8, 35.9, 35.2, 38.4, 35.9, 36.7, 37.9, 39.4, 38.4, 34.9, 38.9, 39.6, 44.5, 41.4, 38.6, 40.0, 39.2, 37.7, 36.5, 35.6, 37.2, 35.2, 37.9, 40.2, 41.0, 42.1, 42.7, 47.7, 47.6, 56.9, 57.9, 57.5, 62.6, 62.5, 62.7, 62.1, 71.1, 70.2, 69.8, 70.6, 78.1, 77.3, 77.9, 80.1, 79.2, 79.3, 76.6, 75.8, 76.8, 74.3, 73.4, 72.1, 74.8, 72.9, 73.3, 71.6, 70.6, 78.1, 78.5, 80.6, 79.7, 82.8, 82.7, 80.6, 80.5, 78.4, 80.3, 76.3, 78.1, 77.8, 85.0, 89.7, 88.4, 87.6], "start": "2018-01", "stats": {"avg": 10.3, "dd": -12.1, "sharpe": 0.92, "posm": 50, "best": 27.1, "worst": 3.4}}, {"name": "MARS-γ", "market": "Crypto futures", "method": "Long-horizon state-transition estimator; lowest turnover of the family, acting only on persistent regime shifts.", "full": "Multi-state Adaptive Regime System · slow", "split": null, "l1": "Backtest 2018–22", "v1": "1.7% a year", "l2": "Backtest 2023–26", "v2": "13.8% a year", "kind": "crypto", "wf": false, "years": [[2018, 16.4], [2019, -3.7], [2020, 2.0], [2021, 7.1], [2022, -13.5], [2023, 31.9], [2024, 10.1], [2025, 9.0], [2026, 4.4]], "curve": [3.0, -0.1, 5.1, 3.6, 3.7, 7.1, 6.8, 11.9, 19.5, 19.0, 16.9, 16.4, 15.0, 15.1, 15.1, 15.0, 15.0, 19.0, 17.4, 15.3, 14.1, 11.5, 13.6, 12.6, 10.6, 11.8, 16.2, 20.3, 24.7, 23.4, 17.7, 21.4, 21.8, 17.9, 16.0, 14.6, 18.8, 23.2, 21.3, 21.0, 22.0, 17.9, 14.3, 20.9, 26.6, 26.7, 23.5, 21.8, 20.8, 17.6, 14.7, 12.1, 9.6, 5.9, 4.4, 4.0, 4.1, 5.0, 8.6, 8.3, 14.9, 14.3, 22.5, 30.8, 29.7, 33.5, 33.0, 33.0, 32.4, 39.5, 40.5, 40.2, 39.0, 43.1, 44.6, 44.8, 42.7, 42.3, 45.6, 45.0, 43.9, 51.6, 51.1, 50.3, 48.3, 60.0, 58.0, 60.3, 61.2, 58.7, 59.6, 59.4, 58.3, 57.9, 60.5, 59.3, 54.7, 54.4, 52.9, 53.0, 53.8, 55.7, 54.7, 58.7, 62.0, 60.3, 63.6], "start": "2018-01", "stats": {"avg": 7.4, "dd": -22.6, "sharpe": 0.69, "posm": 44, "best": 31.9, "worst": -13.5}}, {"name": "PRISM", "market": "Crypto futures", "method": "Intermediate-horizon structure-completion model gated by higher-timeframe impulse coherence; volatility-normalised risk budget.", "full": "Pattern Resolution with Impulse-Synchronised Models", "split": 2023, "l1": "Backtest 2018–22", "v1": "29.8% a year", "l2": "Walk-forward 2023–26", "v2": "37.0% a year", "kind": "crypto", "wf": true, "years": [[2018, 37.5], [2019, 38.2], [2020, 40.2], [2021, 10.8], [2022, 22.5], [2023, 54.3], [2024, 24.7], [2025, 41.1], [2026, 28.1]], "curve": [-5.2, -4.4, -7.0, -3.8, -4.2, 1.4, 4.8, 10.5, 10.9, 9.8, 40.5, 37.5, 36.9, 48.8, 50.9, 59.3, 58.8, 70.1, 69.2, 71.6, 74.1, 71.0, 76.4, 75.7, 76.6, 85.8, 100.8, 102.8, 101.9, 102.8, 100.5, 115.3, 117.3, 114.9, 113.4, 115.9, 116.7, 115.7, 115.1, 127.4, 124.8, 126.4, 125.5, 128.6, 128.3, 129.3, 131.3, 126.7, 133.1, 134.6, 134.9, 133.5, 140.5, 148.1, 154.4, 154.4, 154.5, 151.5, 151.5, 149.2, 172.6, 173.5, 176.8, 179.6, 171.5, 183.9, 178.9, 184.2, 176.7, 182.0, 202.4, 203.5, 205.9, 205.0, 207.7, 219.1, 214.8, 216.2, 216.2, 219.2, 222.7, 222.1, 227.8, 228.2, 227.3, 234.6, 233.6, 232.3, 241.4, 233.6, 226.1, 224.2, 235.9, 272.6, 279.6, 269.3, 274.1, 280.1, 274.7, 267.1, 260.9, 261.7, 255.7, 286.5, 282.4, 272.9, 297.4], "start": "2018-01", "stats": {"avg": 33.7, "dd": -24.4, "sharpe": 1.13, "posm": 59, "best": 54.3, "worst": 10.8}}, {"name": "APEX", "market": "Crypto futures", "method": "Daily-scale persistence harvester with adaptive volatility envelopes and convex exposure scaling, applied across several assets.", "full": "Adaptive Persistence EXtraction", "split": 2023, "l1": "Backtest 2018–22", "v1": "17.6% a year", "l2": "Walk-forward 2023–26", "v2": "17.8% a year", "kind": "crypto", "wf": true, "years": [[2018, -3.3], [2019, 24.4], [2020, 17.6], [2021, 51.0], [2022, -2.0], [2023, 8.9], [2024, 29.2], [2025, 17.4], [2026, 15.7]], "curve": [0.0, -0.2, -0.2, -1.0, -1.3, -2.4, -2.4, -2.6, -2.6, -2.8, -3.1, -3.3, -3.5, -3.7, -2.5, -2.5, -2.9, -2.9, 15.8, 15.6, 19.9, 21.3, 21.1, 21.1, 20.0, 23.1, 26.7, 26.6, 26.4, 28.4, 28.1, 28.1, 39.4, 39.1, 38.9, 38.8, 52.4, 52.0, 86.6, 86.3, 87.1, 86.8, 86.8, 86.8, 90.6, 90.2, 89.9, 89.7, 89.1, 88.9, 88.7, 89.5, 89.5, 89.5, 89.0, 89.0, 89.0, 88.4, 87.8, 87.8, 87.8, 89.5, 98.4, 97.8, 98.9, 98.9, 98.8, 98.8, 98.8, 97.9, 98.4, 96.7, 101.3, 101.3, 103.5, 116.1, 122.0, 121.7, 120.7, 119.2, 118.9, 117.7, 119.0, 125.9, 125.0, 124.6, 124.0, 123.8, 123.8, 133.0, 132.0, 132.5, 135.1, 143.3, 143.3, 143.3, 142.2, 142.2, 152.1, 152.1, 151.6, 151.6, 151.6, 150.9, 150.6, 159.0, 159.0], "start": "2018-01", "stats": {"avg": 17.9, "dd": -4.3, "sharpe": 1.07, "posm": 27, "best": 51.0, "worst": -3.3}}, {"name": "VEGA", "market": "Crypto futures", "method": "Intraday liquidity-expansion trigger conditioned on oscillator exhaustion and macro-regime alignment; fixed temporal decay exit.", "full": "Volatility-Expansion Gated Activation", "split": null, "l1": "Backtest 2018–22", "v1": "13.6% a year", "l2": "Backtest 2023–26", "v2": "29.3% a year", "kind": "crypto", "wf": false, "years": [[2018, 3.0], [2019, 3.4], [2020, 54.8], [2021, 6.8], [2022, 0.0], [2023, 104.4], [2024, 18.0], [2025, 17.9], [2026, -22.8]], "curve": [7.9, 6.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 1.8, 7.6, 17.3, 12.8, 8.8, 9.4, 8.2, 6.4, 6.4, 3.4, 6.9, 4.5, 3.9, 14.3, 6.4, 25.6, 28.7, 24.7, 28.6, 49.2, 61.2, 68.1, 71.8, 75.8, 70.1, 76.8, 76.8, 76.8, 69.5, 68.8, 74.9, 67.7, 68.0, 68.0, 68.0, 68.0, 68.0, 68.0, 68.0, 68.0, 68.0, 68.0, 68.0, 68.0, 68.0, 76.6, 87.0, 118.6, 118.2, 118.7, 137.4, 131.5, 129.9, 129.9, 151.7, 158.8, 172.4, 163.1, 178.3, 168.9, 166.7, 181.8, 178.0, 179.0, 176.1, 174.9, 182.2, 190.0, 190.4, 184.5, 178.7, 176.9, 175.0, 195.9, 192.4, 199.7, 205.5, 196.1, 209.5, 208.2, 208.2, 208.2, 208.2, 208.2, 208.2, 208.2, 208.2, 208.2, 209.3, 198.1, 188.6, 185.4], "start": "2018-01", "stats": {"avg": 26.0, "dd": -24.1, "sharpe": 0.82, "posm": 34, "best": 104.4, "worst": -22.8}}, {"name": "AXIS", "market": "Crypto futures", "method": "Session-microstructure engine exploiting opening-auction range dislocation under participation-volume conditioning.", "full": "Auction eXcursion & Intraday Session model", "split": null, "l1": "Backtest 2018–22", "v1": "15.9% a year", "l2": "Backtest 2023–26", "v2": "36.6% a year", "kind": "crypto", "wf": false, "years": [[2018, 0.0], [2019, 3.6], [2020, 47.6], [2021, 19.3], [2022, 8.9], [2023, 88.1], [2024, 40.5], [2025, 2.8], [2026, 15.0]], "curve": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 3.6, 7.1, 7.1, 6.1, 16.5, 17.0, 34.4, 49.4, 49.9, 49.9, 48.0, 48.0, 51.2, 51.2, 49.8, 46.3, 53.9, 53.2, 54.7, 48.7, 50.6, 59.2, 59.9, 65.4, 70.5, 76.6, 76.3, 77.5, 74.6, 74.2, 76.4, 77.7, 76.1, 78.7, 86.8, 88.1, 79.4, 84.0, 89.2, 105.8, 121.8, 116.4, 135.0, 140.1, 155.9, 156.1, 159.7, 164.3, 167.5, 181.4, 185.0, 185.0, 192.1, 218.4, 210.7, 216.8, 217.4, 216.2, 208.0, 208.0, 208.0, 207.1, 209.2, 208.1, 203.2, 209.7, 208.0, 211.8, 208.3, 203.3, 202.4, 211.3, 210.8, 211.5, 217.7, 213.6, 211.6, 217.1, 220.7, 222.0, 231.0, 230.5, 225.0, 225.8], "start": "2018-01", "stats": {"avg": 26.4, "dd": -16.0, "sharpe": 1.13, "posm": 48, "best": 88.1, "worst": 0.0}}, {"name": "CREST", "market": "Crypto futures", "method": "Daily retracement-continuation model operating only inside established positive-drift regimes.", "full": "Conditional Reversion in Elevated-Strength Trends", "split": null, "l1": "Backtest 2018–22", "v1": "25.8% a year", "l2": "Backtest 2023–26", "v2": "28.2% a year", "kind": "crypto", "wf": false, "years": [[2018, -11.3], [2019, 35.2], [2020, 55.9], [2021, 54.6], [2022, -5.4], [2023, 14.8], [2024, 23.3], [2025, 46.7], [2026, 28.0]], "curve": [0.0, -1.4, -2.4, -2.7, -1.8, -3.2, -3.2, -3.3, -5.0, -7.6, -9.8, -11.3, -10.7, -6.9, -4.7, 15.1, 23.0, 22.2, 22.4, 24.5, 28.1, 27.1, 24.5, 23.9, 30.9, 42.2, 42.0, 41.4, 41.2, 44.2, 45.0, 76.2, 74.1, 73.2, 80.9, 79.8, 92.7, 128.4, 127.9, 131.5, 134.4, 133.5, 132.8, 136.8, 135.0, 134.8, 135.8, 134.4, 132.1, 133.8, 134.2, 134.6, 134.6, 134.6, 133.9, 133.8, 132.8, 132.0, 131.6, 129.0, 136.2, 144.6, 142.5, 142.7, 140.9, 139.6, 135.4, 134.9, 133.2, 133.4, 142.1, 143.9, 143.0, 145.4, 163.0, 166.1, 168.3, 167.3, 165.4, 164.8, 164.3, 166.6, 170.1, 167.2, 165.4, 167.9, 166.6, 166.0, 174.0, 171.8, 171.9, 199.5, 201.3, 214.5, 214.6, 213.8, 246.1, 245.9, 245.3, 242.4, 240.7, 240.2, 239.9, 238.0, 243.9, 241.9, 241.9], "start": "2018-01", "stats": {"avg": 26.7, "dd": -11.4, "sharpe": 1.1, "posm": 43, "best": 55.9, "worst": -11.3}}];
+    const sel = DATA.find(e => e.name === this.state.open) || null;
+    const ACC = this.props.accent ?? '#0E6B50';
+    const engines = DATA.map(e => ({ ...e, accent: ACC, hasData: !!e.curve, open: () => this.setState({ open: e.name }) }));
+    const base = { accent: this.props.accent ?? '#0E6B50', engines, show: !!sel, close: () => this.setState({ open: null }) };
+    if (!sel) return { ...base, d: {}, tiles: [], yearsList: [], curvePath: '', ddPath: '', barsBT: '', barsOOS: '', zeroY: 110, splitX: 0, splitW: 0 };
+    const eq = sel.kind === 'equity';
+    const c = sel.curve, n = c.length;
+    const v = eq ? c.map(x => Math.log10(x)) : c;
+    const lo = Math.min(...v, 0), hi = Math.max(...v);
+    const X = i => (i / (n - 1)) * 1000, Y = val => 290 - ((val - lo) / (hi - lo || 1)) * 280;
+    let d = '', peak = -1e9, dd = 'M0 290 ';
+    const ddv = [];
+    c.forEach((x, i) => { d += (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v[i]).toFixed(1) + ' '; peak = Math.max(peak, x); ddv.push(eq ? (x / peak - 1) * 100 : x - peak); });
+    const ddMin = Math.min(...ddv, -1);
+    ddv.forEach((q, i) => { dd += 'L' + X(i).toFixed(1) + ' ' + (290 - (q / ddMin) * 60).toFixed(1) + ' '; });
+    dd += 'L1000 290 Z';
+    const startYear = parseInt(sel.start.slice(0, 4), 10), startMonth = parseInt(sel.start.slice(5, 7), 10);
+    let splitX = 1000, splitW = 0;
+    if (sel.split) { const idx = (sel.split - startYear) * 12 - (startMonth - 1); splitX = X(Math.max(0, idx)); splitW = 1000 - splitX; }
+    const ys = sel.years, rs = ys.map(y => y[1]);
+    const top = Math.max(...rs, 1), bot = Math.min(...rs, 0), span = top - bot;
+    const zeroY = 10 + (top / span) * 200, bw = 1000 / ys.length;
+    let bt = '', oos = '';
+    ys.forEach((y, i) => { const h = Math.abs(y[1]) / span * 200, yy = y[1] >= 0 ? zeroY - h : zeroY, x0 = i * bw + bw * 0.18, w = bw * 0.64;
+      const r = 'M' + x0.toFixed(1) + ' ' + yy.toFixed(1) + 'h' + w.toFixed(1) + 'v' + Math.max(h, 0.5).toFixed(1) + 'h' + (-w).toFixed(1) + 'Z ';
+      if (sel.split && y[0] >= sel.split) oos += r; else bt += r; });
+    const oosWord = sel.split ? (sel.kind === 'equity' ? 'out-of-sample' : 'walk-forward') : 'not separated (fixed settings)';
+    const typeOf = yr => sel.split && yr >= sel.split ? (sel.kind === 'equity' ? 'Out-of-sample' : 'Walk-forward') : 'Backtest';
+    const pct = x => (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(1) + '%';
+    const st = sel.stats;
+    const tiles = [
+      { label: eq ? 'Compound return' : 'Average year', value: st.avg.toFixed(1) + '%', note: eq ? 'a year, 2008–2026' : 'simple, 2018–2025' },
+      { label: 'Largest fall', value: eq ? st.dd.toFixed(1) + '%' : st.dd.toFixed(1) + ' pts', note: 'peak to trough' },
+      { label: 'Sharpe ratio', value: st.sharpe.toFixed(2), note: 'annualised' },
+      { label: 'Positive months', value: st.posm + '%', note: 'share of months up' },
+      { label: 'Best year', value: pct(st.best), note: '' },
+      { label: 'Worst year', value: pct(st.worst), note: '' },
+    ];
+    return { ...base, d: sel, tiles, curvePath: d, ddPath: dd, splitX, splitW, zeroY, barsBT: bt, barsOOS: oos,
+      curveTitle: eq ? 'Growth of 100 (log scale)' : 'Cumulative return, % (simple)',
+      firstYear: String(startYear), lastYear: String(ys[ys.length - 1][0]),
+      splitLabel: sel.split ? 'Unseen data from ' + sel.split : '',
+      shadeNote: sel.split ? 'years the rules had never seen.' : 'none for this engine (fixed settings throughout).',
+      oosWord, freqWord: eq ? 'monthly' : 'daily',
+      yearsList: ys.map(y => ({ year: String(y[0]), short: "'" + String(y[0]).slice(2), ret: pct(y[1]), type: typeOf(y[0]) })) };
+  }
+}
+
+const rvC=new Component(); rvC.props={}; rvC.state={open:null};
+rvC.setState=function(o){Object.assign(this.state,o);};
+function rvRender(){
+  const v=rvC.renderVals();
+  document.getElementById('rv-cards').innerHTML=v.engines.map(e=>`
+          <article style="border: 1px solid #e5e5e5; padding: 24px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+            <p style="margin: 0; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #111111">${e.market}</p>
+            <h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 26px; letter-spacing: 0.06em; color: #000000">${e.name}</h3>
+            <p style="margin: -4px 0 0; font-size: 13px; font-style: italic; color: #555555">${e.full}</p>
+            <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #444444">${e.method}</p>
+            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; border-top: 1px solid #e5e5e5; padding-top: 12px; margin-top: auto">
+              <div><p style="margin: 0; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">${e.l1}</p><p style="margin: 4px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 22px; color: #000000">${e.v1}</p></div>
+              <div><p style="margin: 0; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">${e.l2}</p><p style="margin: 4px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 22px; color: #000000">${e.v2}</p></div>
+            </div>
+            ${e.hasData?`
+              <button type="button" onclick="rvOpen('${e.name}')" style="align-self: flex-start; min-height: 44px; padding: 0 18px; border: 1px solid #111111; background: #ffffff; color: #111111; font: inherit; font-size: 14px; cursor: pointer">Open full record →</button>
+            `:""}
+          </article>
+        `).join('');
+  document.getElementById('rv-modal').innerHTML=v.show?`
+      <div role="dialog" aria-modal="true" aria-label="${v.d.name} full record" style="position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,0.55); display: flex; justify-content: center; align-items: flex-start; overflow-y: auto; padding: clamp(8px, 4vw, 40px) clamp(8px, 3vw, 16px)">
+        <div style="position: relative; background: #ffffff; width: 100%; max-width: 1040px; padding: clamp(20px, 5vw, 36px); box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+          <div style="padding-right: 52px">
+            <div>
+              <p style="margin: 0; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #111111">${v.d.market} · Engine record</p>
+              <h2 style="margin: 6px 0 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(34px, 8vw, 52px); letter-spacing: 0.04em; color: #000000">${v.d.name}</h2>
+              <p style="margin: 2px 0 0; font-size: 15px; font-style: italic; color: #555555">${v.d.full}</p>
+            </div>
+            <button type="button" onclick="rvClose()" aria-label="Close" style="position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border: 1px solid #111111; background: #ffffff; color: #111111; font: inherit; font-size: 22px; line-height: 1; cursor: pointer">×</button>
+          </div>
+          <p style="margin: 0; max-width: 820px; font-size: 16px; line-height: 1.65; color: #333333">${v.d.method}</p>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: #e5e5e5; border: 1px solid #e5e5e5">
+            ${v.tiles.map(t=>`
+              <div style="background: #ffffff; padding: 18px; min-width: 0">
+                <p style="margin: 0; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">${t.label}</p>
+                <p style="margin: 8px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 30px; color: #000000">${t.value}</p>
+                <p style="margin: 2px 0 0; font-size: 12px; color: #555555">${t.note}</p>
+              </div>
+            `).join("")}
+          </div>
+
+          <div>
+            <h3 style="margin: 0 0 10px; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 22px; color: #000000">${v.curveTitle}</h3>
+            <div style="border: 1px solid #e5e5e5; padding: 16px 16px 8px">
+              <svg viewBox="0 0 1000 300" width="100%" height="300" preserveAspectRatio="none" role="img" aria-label="${v.curveTitle}">
+                <line x1="0" y1="290" x2="1000" y2="290" stroke="#e5e5e5"></line>
+                <line x1="0" y1="150" x2="1000" y2="150" stroke="#f2f2f2"></line>
+                <line x1="0" y1="10" x2="1000" y2="10" stroke="#f2f2f2"></line>
+                <rect x="${v.splitX}" y="0" width="${v.splitW}" height="300" fill="#f5f5f5"></rect>
+                <path d="${v.ddPath}" fill="#e9e9e9" stroke="none"></path>
+                <path class="rv-draw" d="${v.curvePath}" fill="none" stroke="#111111" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+              </svg>
+              <div style="display: flex; justify-content: space-between; font-size: 12px; color: #555555; padding-top: 6px"><span>${v.firstYear}</span><span>${v.splitLabel}</span><span>${v.lastYear}</span></div>
+            </div>
+            <p style="margin: 8px 0 0; font-size: 12px; color: #555555">Black line: the engine's record. Grey area below: distance from the previous high. Shaded band: ${v.shadeNote}</p>
+          </div>
+
+          <div>
+            <h3 style="margin: 0 0 10px; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 22px; color: #000000">Year by year</h3>
+            <div style="border: 1px solid #e5e5e5; padding: 16px">
+              <svg viewBox="0 0 1000 220" width="100%" height="220" preserveAspectRatio="none" role="img" aria-label="Yearly returns">
+                <line x1="0" y1="${v.zeroY}" x2="1000" y2="${v.zeroY}" stroke="#000000" stroke-width="1" vector-effect="non-scaling-stroke"></line>
+                <path d="${v.barsBT}" fill="#a3a3a3"></path>
+                <path d="${v.barsOOS}" fill="#111111"></path>
+              </svg>
+              <div style="display: flex; justify-content: space-around; gap: 2px; font-size: 11px; color: #555555; padding-top: 6px">
+                ${v.yearsList.map(y=>`<span style="flex: 1; text-align: center; min-width: 0">${y.short}</span>`).join("")}
+              </div>
+              <p style="margin: 10px 0 0; font-size: 12px; color: #555555">Grey bars: backtest. Black bars: ${v.oosWord}.</p>
+            </div>
+          </div>
+
+          <div style="overflow-x: auto; border: 1px solid #e5e5e5">
+            <table style="width: 100%; border-collapse: collapse; font-size: 14px">
+              <thead><tr><th scope="col">Year</th><th scope="col">Return</th><th scope="col">Period</th></tr></thead>
+              <tbody>
+                ${v.yearsList.map(y=>`<tr><td>${y.year}</td><td>${y.ret}</td><td>${y.type}</td></tr>`).join("")}
+              </tbody>
+            </table>
+          </div>
+          <p style="margin: 0; font-size: 12px; line-height: 1.6; color: #555555">Simulated results, not real trading. Sharpe ratio is annualised from ${v.freqWord} returns. Personal research log, not investment advice.</p>
+        </div>
+      </div>
+    `:'';
+  document.body.style.overflow=v.show?'hidden':'';
+}
+function rvOpen(n){rvC.state.open=n;rvRender();}
+function rvClose(){rvC.state.open=null;rvRender();}
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&rvC.state.open)rvClose();});
+rvRender();
+</script>
+</body>
+</html>

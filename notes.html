@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regime Volatility Labs — Research notes</title>
+<meta name="description" content="Regime Volatility Labs — systematic research, mathematical approach.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#111111;text-decoration:none}a:hover{color:#000000;text-decoration:underline}
+</style>
+
+</head>
+<body>
+
+<div style="box-sizing: border-box; background: #ffffff; color: #111111; font-family: Inter, system-ui, sans-serif">
+  <header style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding: 28px 6vw; border-bottom: 1px solid #e5e5e5">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; color: #111111">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" fill="none" stroke="#111111" stroke-width="1.5"></rect><path d="M5 19 L10 12 L14 16 L19 8 L23 13" fill="none" stroke="#111111" stroke-width="1.5"></path></svg>
+      <span style="font-family: 'EB Garamond', Georgia, serif; font-size: 20px; letter-spacing: 0.04em">Regime Volatility Labs</span>
+    </a>
+    <nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 14px">
+      <a href="results.html">Results</a>
+      <a href="notes.html" aria-current="page" style="color: #000000; border-bottom: 1px solid #000000">Notes</a>
+      <a href="index.html">About</a>
+      <a href="index.html">Contact</a>
+    </nav>
+  </header>
+
+  <main style="padding: 56px 6vw 64px; display: flex; flex-direction: column; align-items: center">
+    <div style="width: 100%; max-width: 720px; display: flex; flex-direction: column; gap: 56px">
+      <div>
+        <h1 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 48px; color: #000000">Research notes</h1>
+        <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.65; color: #444444">What we test, what fails, and what we learn. Results and principles only — never trade calls.</p>
+      </div>
+
+      <article style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #e5e5e5; padding-top: 32px">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #555555">Note 01 · Method</p>
+        <h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.2; color: #000000">Why we only trust years a strategy has never seen</h2>
+        <p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 19px; line-height: 1.7; color: #222222">Almost any rule can be made to look brilliant on the past. Try enough settings and one will fit history perfectly — and then fail the moment it meets new data. The industry calls this overfitting; we call it the most expensive mistake in research.</p>
+        <p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 19px; line-height: 1.7; color: #222222">Our defence is simple and strict. Every engine is built on one stretch of history, then its rules are frozen and run on later years it has never seen. Where we can, we go further with walk-forward testing: before each year, settings are chosen using only the years before it, exactly as they would have been in real time. An engine earns a place only if it keeps working out of sample. Most ideas do not.</p>
+      </article>
+
+      <article style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #e5e5e5; padding-top: 32px">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #555555">Note 02 · Costs</p>
+        <h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.2; color: #000000">The edge that fees ate</h2>
+        <p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 19px; line-height: 1.7; color: #222222">A popular intraday setup — a liquidity sweep followed by a fair-value-gap inversion — circulates widely on social media. We tested it on more than 70,000 trades across BTC and ETH since 2018. It won almost exactly 50% of the time at a one-to-one target: a coin flip before costs.</p>
+        <p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 19px; line-height: 1.7; color: #222222">After fees and slippage, every version lost between 0.16 and 0.34 of its risk per trade. Short holding periods mean tight stops, and tight stops make costs a large share of every trade. The lesson generalises: a strategy that trades often needs a far larger edge than one that trades rarely, and most short-term patterns simply do not have it.</p>
+      </article>
+
+      <article style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #e5e5e5; padding-top: 32px">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #555555">Note 03 · Indian equities</p>
+        <h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.2; color: #000000">The multibagger problem</h2>
+        <p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 19px; line-height: 1.7; color: #222222">Of roughly a thousand liquid NSE stocks at the end of 2015, 75 rose ten-fold or more over the next decade. Multibaggers are not rare in India. Spotting them in advance is another matter.</p>
+        <p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 19px; line-height: 1.7; color: #222222">We rebuilt a point-in-time record of company results from official exchange filings and tested popular quality-growth-value screens on companies the rules had never seen. The screens beat the average stock, but not consistently enough to call them reliable multibagger pickers. At the start, future ten-baggers looked surprisingly ordinary — their growth and re-rating lay in the future, not in the accounts.</p>
+        <p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 19px; line-height: 1.7; color: #222222">What does capture part of these moves is following strength once it appears, and holding winners rather than selling them early. We continue to research the fundamental side; results will appear under the QUEST engine when testing is complete.</p>
+      </article>
+
+      <article style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #e5e5e5; padding-top: 32px">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #555555">Note 04 · Data</p>
+        <h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.2; color: #000000">Counting the companies that disappeared</h2>
+        <p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 19px; line-height: 1.7; color: #222222">Most free stock data quietly drops companies that were delisted, merged or went bust. A test run on today's survivors looks far better than reality, because the losers have been removed in advance. This is survivorship bias, and it flatters almost every backtest you will see online.</p>
+        <p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 19px; line-height: 1.7; color: #222222">Our equity research is built from daily exchange records that include every company that traded, alive or dead, with renamed companies linked by their identifiers. It is slower to build and less flattering to look at. It is also the only kind of result worth publishing.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer style="padding: 28px 6vw 36px; border-top: 1px solid #e5e5e5; font-size: 12px; line-height: 1.7; color: #555555">
+    <p style="margin: 0; max-width: 900px">Personal research log, not investment advice. Not registered with SEBI as an investment adviser or research analyst; no money is managed for others. This site does not collect personal data, set cookies or track visitors.</p>
+  </footer>
+</div>
+
+
+</body>
+</html>
